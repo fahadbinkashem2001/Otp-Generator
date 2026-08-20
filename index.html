@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Generator</title>
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/switch.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div class="otp-section">
+        <div class="otp-container">
+            <h1>otp code generator</h1>
+            <div class="otp-input-list">
+                <input type="text" class="otp-input" maxlength="1">
+                <input type="text" class="otp-input" maxlength="1">
+                <input type="text" class="otp-input" maxlength="1">
+                <input type="text" class="otp-input" maxlength="1">
+            </div>
+            <div class="generate-otp-content">Loading...</div>
+            <div class="otp-validation"></div>
+            <!-- switch -->
+            <label class="label">
+                <div id="mode">Dark Mode</div>
+                <div class="toggle" id="switch-button">
+                    <input id="switch-button-toggler" class="toggle-state" type="checkbox" name="check" value="check">
+                    <div class="indicator"></div>
+                </div>
+            </label>
+        </div>
+    </div>
+
+    <!-- <div>Our OTP Code is 3209</div>
+    <div><button type="submit">Reset</button></div>
+    <div><p>Expires in 0 s</p></div> -->
+
+</body>
+</html>

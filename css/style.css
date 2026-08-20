@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --theme-bg: #e0e0e0;
+    --theme-text: black;
+}
+
+body{
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background: var(--theme-bg);
+}
+
+.otp-section{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.otp-container{
+    width: 800px;
+    height: 400px;
+    /* margin: auto; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+    border-radius: 50px;
+    background-color: var(--theme-bg);
+    box-shadow:  5px 5px 10px #a8a8a8,
+                -5px -5px 10px #ffffff;
+    position: relative;
+}
+
+.otp-container h1{
+    font-size: 50px;
+    text-transform: capitalize;
+    color: black;
+}
+
+.otp-container .otp-input-list{
+    padding: 20px 0;
+}
+
+.otp-container .otp-input-list input{
+    width: 60px;
+    height: 60px;
+    border-radius: 40px;
+    border: transparent;
+    font-size: 50px;
+    padding: 5px;
+    text-align: center;
+}
+
+.otp-container .otp-input-list input:focus{
+    outline: none;
+}
+
+.otp-container .generate-otp-content ,.otp-container .otp-validation{
+    font-size: 24px;
+}
+
+#mode{
+    position: absolute;
+    top: 60px;
+    right: 30px;
+}
+
+.code,
+.expire-text {
+    color: var(--theme-text);
+}
+
+.fail{
+    color: red;
+}
+
+.success{
+    color: green;
+}
+
+#switch-button{
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    cursor: pointer;
+}
+
+.reset-button button{
+    background-color: red;
+    color: white;
+    padding: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border: transparent;
+    border-radius: 10px;
+    margin: 10px 0;
+}
