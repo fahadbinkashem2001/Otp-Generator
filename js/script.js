@@ -60,15 +60,23 @@ function generateOtp(){
 };
 
 function otpSuccess(){
+    clearInterval(timerId);
     otpValidation.classList.remove("fail");
     otpValidation.classList.add("success");
     otpValidation.innerText = "OTP Has Been Validate Successfully!";
+
+    const expireText = document.querySelector(".expire-text");
+    expireText.style.visibility = "hidden";
 };
 
 function otpFail(){
+    clearInterval(timerId);
     otpValidation.classList.remove("success");
     otpValidation.classList.add("fail");
     otpValidation.innerText = "OTP Does not Match!";
+
+    const expireText = document.querySelector(".expire-text");
+    expireText.style.visibility = "hidden";
 };
 
 function validateOtp(){
@@ -119,6 +127,12 @@ function reset(){
     dynamicOtpCode = null;
     ourOtp = "";
     optTime = 15;
+    const inputs = otpInputList.querySelectorAll("input");
+    inputs.forEach((input)=>{
+        input.value = "";
+    });
+    otpValidation.innerText = "";
+    otpInputList.classList.remove("fail","success");
     generateOtpContent.innerHTML = "Loading...";
     setTimeout(displayOtp, 1000);
 };
